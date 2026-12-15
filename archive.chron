@@ -1,6 +1,6 @@
 title: Poseidon community-archive chronicle
-chronicleVersion: 1.75.0
-lastModified: 2026-11-25
+chronicleVersion: 1.76.0
+lastModified: 2026-12-15
 packages:
 - title: 2010_RasmussenNature
   version: 2.1.1
@@ -93,6 +93,10 @@ packages:
 - title: 2015_AllentoftNature
   version: 2.1.1
   commit: 7f52e722d29286ccf04320b5dfb6efee4b19e9f5
+  path: 2015_AllentoftNature
+- title: 2015_AllentoftNature
+  version: 2.1.2
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
   path: 2015_AllentoftNature
 - title: 2015_CassidyPNAS
   version: 2.1.1
@@ -310,6 +314,10 @@ packages:
   version: 2.1.1
   commit: 7f52e722d29286ccf04320b5dfb6efee4b19e9f5
   path: 2018_DamgaardNature
+- title: 2018_DamgaardNature
+  version: 2.1.2
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
+  path: 2018_DamgaardNature
 - title: 2018_DamgaardScience
   version: 2.1.1
   commit: 7f52e722d29286ccf04320b5dfb6efee4b19e9f5
@@ -361,6 +369,10 @@ packages:
 - title: 2018_Lamnidis_Fennoscandia
   version: 2.1.1
   commit: 9d1d1c23c91a6b2c260b659c77f32d093422d7db
+  path: 2018_Lamnidis_Fennoscandia
+- title: 2018_Lamnidis_Fennoscandia
+  version: 2.1.2
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
   path: 2018_Lamnidis_Fennoscandia
 - title: 2018_LindoScienceAdvances
   version: 2.1.1
@@ -618,6 +630,10 @@ packages:
   version: 2.2.1
   commit: 9d1d1c23c91a6b2c260b659c77f32d093422d7db
   path: 2019_Olalde_Iberia
+- title: 2019_Olalde_Iberia
+  version: 2.2.2
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
+  path: 2019_Olalde_Iberia
 - title: 2019_Prendergast_EastAfrica
   version: 2.2.0
   commit: 7f52e722d29286ccf04320b5dfb6efee4b19e9f5
@@ -781,6 +797,10 @@ packages:
 - title: 2020_Jeong_EurasiaEasternSteppe
   version: 1.2.1
   commit: 691980481e7155a589f88d353bf69d70f281dcf0
+  path: 2020_Jeong_EurasiaEasternSteppe
+- title: 2020_Jeong_EurasiaEasternSteppe
+  version: 1.2.2
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
   path: 2020_Jeong_EurasiaEasternSteppe
 - title: 2020_Linderholm_Poland
   version: 2.2.0
@@ -1134,6 +1154,10 @@ packages:
   version: 1.0.0
   commit: b379f951d8c210e27153876e329d7800ca4b892f
   path: 2022_Liu_Micronesia
+- title: 2022_Liu_Micronesia
+  version: 1.0.1
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
+  path: 2022_Liu_Micronesia
 - title: 2022_Yu_VanDeLoosdrecht_Sicily
   version: 1.0.0
   commit: 655ced28348aaf1bcfb36d3852a9474eaf8ad13d
@@ -1165,6 +1189,10 @@ packages:
 - title: 2023_Koptekin_SouthwestAsia
   version: 1.1.1
   commit: 9d1d1c23c91a6b2c260b659c77f32d093422d7db
+  path: 2023_Koptekin_SouthwestAsia
+- title: 2023_Koptekin_SouthwestAsia
+  version: 1.1.2
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
   path: 2023_Koptekin_SouthwestAsia
 - title: 2023_Maier_IndusPeriphery
   version: 1.0.0
@@ -1329,6 +1357,10 @@ packages:
 - title: 2025_Naegele_PapuaNewGuinea
   version: 1.0.0
   commit: 4d458859452c44532e09fae941993ef078032172
+  path: 2025_Naegele_PapuaNewGuinea
+- title: 2025_Naegele_PapuaNewGuinea
+  version: 1.0.1
+  commit: d3ce1d2459d6ea4c1f954d473f923db35e8e2c0e
   path: 2025_Naegele_PapuaNewGuinea
 - title: 2025_Nordfors_MedievalFinland
   version: 1.0.0
